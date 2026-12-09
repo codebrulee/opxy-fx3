@@ -5,6 +5,12 @@ as FX I and II do. It is an [Open-XY](https://github.com/etcetc000/open-xy)
 extension: the SDK's third send runs the audio, the effect and its pages; this
 extension decides what Aux 5's controls do on it.
 
+## Requires
+
+An Open-XY SDK with the third send (`opxy/third_send.hpp`, `"third_send"` in
+`extension.json`). It is not in `staging` yet; until it is, plain `staging`
+refuses this extension's `third_send` field.
+
 ## Using it
 
 1. On Aux 5, turn the Input encoder all the way up, past main out, to **send**.
