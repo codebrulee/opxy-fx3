@@ -1,0 +1,9 @@
+{
+  "id": "fx3",
+  "name": "FX III",
+  "description": "A third send effect on Aux 5: set its Input to send, then Shift + M1 or Shift + Aux 5 picks the effect, as on FX I and II.",
+  "note": "Press M1 again for the Input page; encoder 1's press there turns the send off.",
+  "claims": [],
+  "actions": [],
+  "third_send": {}
+}
