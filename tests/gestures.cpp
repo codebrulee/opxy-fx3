@@ -56,6 +56,12 @@ int main() {
     check(gesture(send::m1_again) && shown_page == send::effect_page, "M1 again returns to the effect page");
     check(lists == 0 && !off, "M1 again opens no list and keeps the bypass");
 
+    // Aux 5's key again swaps the same way.
+    reset();
+    check(gesture(send::track_key_again) && shown_page == send::input_page, "Aux 5's key again shows the Input page");
+    check(gesture(send::track_key_again) && shown_page == send::effect_page, "Aux 5's key again returns to the effect page");
+    check(lists == 0 && !off, "Aux 5's key again opens no list and keeps the bypass");
+
     // Encoder 1's press on the Input page turns the send off and on.
     reset();
     check(gesture(send::encoder1_press) && off, "encoder 1's press turns the send off");

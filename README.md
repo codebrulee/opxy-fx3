@@ -21,8 +21,11 @@ refuses this extension's `third_send` field.
 3. **M1** shows the effect's page: its own page if it has one (all eight
    controls, the shift row on Shift), otherwise stock's FX page with Level on
    the fourth encoder, badged **FX III**.
-4. **M1 again** swaps to the Input page and back. There, **encoder 1's press**
+4. **M1 again**, or **Aux 5** again, swaps to the Input page and back. There, **encoder 1's press**
    turns the send off and on; turning encoder 1 down leaves send.
+
+While Aux 5 is on send, the keyboard and the octave keys play the last
+instrument track, as on FX I and II.
 
 The choice, its controls and the bypass are saved with the project.
 
