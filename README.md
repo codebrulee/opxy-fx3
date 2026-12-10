@@ -24,8 +24,17 @@ refuses this extension's `third_send` field.
 4. **M1 again**, or **Aux 5** again, swaps to the Input page and back. There, **encoder 1's press**
    turns the send off and on; turning encoder 1 down leaves send.
 
-While Aux 5 is on send, the keyboard and the octave keys play the last
-instrument track, as on FX I and II.
+While Aux 5 is on send:
+
+- The keyboard and the octave keys play the last instrument track, as on FX I
+  and II.
+- In the mixer, **Shift + encoder 1** sets the selected instrument track's send
+  to FX III (or every track edited together; MIDI tracks have none), where
+  stock repeats encoder 1's FX I send. Like encoder 2 for FX II, it
+  shows the send as a bar under a III square for a moment.
+- FX III is named where stock shows the send: "FX III" in the Input page's box
+  (grey while the send is off), the aux row of the send levels (Shift on an
+  instrument's filter page) and Aux 5's column in the mixer.
 
 The choice, its controls and the bypass are saved with the project.
 
@@ -35,8 +44,6 @@ The choice, its controls and the bypass are saved with the project.
   as on FX I and II.
 - After about six seconds of silence in and out the effect stops running, until
   the sends carry sound again.
-- The Input page shows send's own icon only with artwork that has a sixth input
-  icon; stock's artwork shows main out's.
 - Projects keep an SDK effect's choice by its number, so build with the same
   `--layout` to keep it.
 - OS 1.2.1 only.

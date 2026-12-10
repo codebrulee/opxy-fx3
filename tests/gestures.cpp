@@ -73,10 +73,6 @@ int main() {
     check(!gesture(send::gesture_count), "an unknown gesture is left alone");
     check(lists == 0 && !off && shown_page == send::effect_page, "and changes nothing");
 
-    // The controls meet the SDK's limits.
-    static constexpr send::Controls controls = {gesture, "fx III", "III"};
-    static_assert(send::valid_controls(controls), "FX III's controls fit the SDK's limits");
-
     if (!failures) std::printf("fx3 gestures: ok\n");
     return failures ? 1 : 0;
 }

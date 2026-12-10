@@ -7,7 +7,6 @@
 namespace opxy { namespace extensions { namespace fx3 {
 
 extern constexpr Hooks hooks = Hooks();
-// The list is titled as FX I and II's are, lower case; the FX page's badge reads III.
-extern constexpr third_send::Controls send_controls = {gesture, "fx III", "III"};
+extern constexpr third_send::Controls send_controls = {gesture};
 
 }}}
