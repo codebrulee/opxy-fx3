@@ -41,14 +41,14 @@ int main() {
     namespace send = opxy::third_send;
     using opxy::extensions::fx3::gesture;
 
-    // Shift + M1 and Shift + Aux 5's key both open the list, as on FX I and II.
+    // Shift + Aux 5's key opens the list, as on FX I and II; Shift + M1 stays stock's.
     reset();
-    check(gesture(send::shift_m1) && lists == 1, "Shift + M1 opens the effect list");
-    check(gesture(send::shift_track_key) && lists == 2, "Shift + the track key opens the effect list");
+    check(!gesture(send::shift_m1) && lists == 0, "Shift + M1 is left to stock");
+    check(gesture(send::shift_track_key) && lists == 1, "Shift + the track key opens the effect list");
     check(shown_page == send::effect_page && !off, "opening the list changes neither the page nor the bypass");
     // A list that can't open (no effect available) leaves the gesture to the next owner.
     list_opens = false;
-    check(!gesture(send::shift_m1), "a list that can't open leaves Shift + M1 to the next owner");
+    check(!gesture(send::shift_track_key), "a list that can't open leaves Shift + the track key to the next owner");
 
     // M1 again swaps between the effect page and the Input page.
     reset();

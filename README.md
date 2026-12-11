@@ -16,7 +16,7 @@ refuses this extension's `third_send` field.
 1. On Aux 5, turn the Input encoder all the way up, past main out, to **send**.
    Aux 5 now takes every track's aux send (each track's send level) and returns
    it through an effect. Aux 5's Level and Mix set the return.
-2. **Shift + M1** or **Shift + Aux 5** opens the effect list, titled "fx III":
+2. **Shift + Aux 5** opens the effect list, titled "fx III":
    stock's send effects, then every send effect in your build.
 3. **M1** shows the effect's page: its own page if it has one (all eight
    controls, the shift row on Shift), otherwise stock's FX page with Level on
